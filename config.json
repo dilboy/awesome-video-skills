@@ -1,0 +1,30 @@
+{
+  "min_stars": 1000,
+  "rising_days": 30,
+  "rising_min_stars": 300,
+  "relevance_regex": "video|视频|短剧|漫剧|剪辑|剪映|分镜|口播|数字人|remotion|hyperframes|capcut|seedance|higgsfield|kling|manim|motion|animat|动画|动效|ffmpeg|film|cinema|shorts|reels|tiktok|抖音|subtitle|字幕|youtube",
+  "queries": [
+    "video skill in:name,description",
+    "video skills in:name,description",
+    "video claude in:name,description",
+    "video codex in:name,description",
+    "video agents in:name,description",
+    "remotion skill in:name,description,readme",
+    "hyperframes in:name,description,readme",
+    "video topic:claude-skills",
+    "video topic:agent-skills",
+    "video topic:claude-code",
+    "motion skill in:name,description",
+    "animation skill in:name,description",
+    "film skill in:name,description",
+    "seedance skill in:name,description,readme",
+    "manim skill in:name,description",
+    "ffmpeg skill in:name,description,readme",
+    "视频 skill in:name,description",
+    "短剧 skill in:name,description,readme",
+    "剪辑 skill in:name,description,readme",
+    "动画 skill in:name,description",
+    "remotion in:name,description",
+    "shorts skill in:name,description"
+  ]
+}
