@@ -1,5 +1,7 @@
 # Agentchengfeng/chengfeng-videocut-skills
 
+简体中文 | [English](en/Agentchengfeng__chengfeng-videocut-skills.md)
+
 > **中文口播剪辑思路很好，但目前安装门槛高，建议先观望。**
 
 [GitHub](https://github.com/Agentchengfeng/chengfeng-videocut-skills) · 分类：剪辑与后期 · 研究日期：2026-12-24

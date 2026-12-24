@@ -1,5 +1,7 @@
 # Emily2040/seedance-2.0
 
+简体中文 | [English](en/Emily2040__seedance-2.0.md)
+
 > **Seedance 提示词方法论最细的一个，但展示样片还没渲染。**
 
 [GitHub](https://github.com/Emily2040/seedance-2.0) · 分类：AI 生成、短剧与提示词 · 研究日期：2026-12-24

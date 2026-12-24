@@ -1,5 +1,7 @@
 # greensock/gsap-skills
 
+简体中文 | [English](en/greensock__gsap-skills.md)
+
 > **写网页动画必装的官方知识包，但它本身不出视频。**
 
 [GitHub](https://github.com/greensock/gsap-skills) · 分类：代码生成视频与动效 · 研究日期：2026-12-24

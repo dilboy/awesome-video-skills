@@ -1,5 +1,7 @@
 # bradautomates/claude-video
 
+简体中文 | [English](en/bradautomates__claude-video.md)
+
 > **让 Agent 看视频的通用入口。** 单一维护者，更新已放缓。
 
 [GitHub](https://github.com/bradautomates/claude-video) · 分类：看懂与拆解视频 · 研究日期：2026-12-24

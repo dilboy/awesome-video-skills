@@ -2,7 +2,7 @@
 """扫描 GitHub 上的视频制作 Skill。只依赖标准库和已登录的 gh CLI。
 
   python3 scripts/scan.py            扫描：刷新 star、记录历史、写出 data/candidates.json
-  python3 scripts/scan.py --render   只根据 data/skills.json 重新生成 README.md
+  python3 scripts/scan.py --render   只根据 data/skills.json 重新生成 README.md 和 README.en.md
 
 新候选不会自动收录：读过内容、写好研究报告后，再写入 skills.json 或 ignored.json。
 """
@@ -154,8 +154,18 @@ def scan():
         print(f"  {c['stars']:>7}  {c['repo']}  [{c['skill_count']} skill]  {c['description'][:90]}")
 
 
-def report_path(repo):
-    return f"reports/{repo.replace('/', '__')}.md"
+def report_path(repo, lang="zh"):
+    return f"reports/{'en/' if lang == 'en' else ''}{repo.replace('/', '__')}.md"
+
+
+TEXT = {
+    "zh": {"out": "README.md", "tpl": "README.tpl.md", "summary": "summary", "view": "查看", "archived": "（已归档）",
+           "head": "| 项目 | Star | 近 7 天 | 创建 | 许可证 | 一句话 | 报告 |", "sep": "：",
+           "lic": {"NOASSERTION": "自定义"}},
+    "en": {"out": "README.en.md", "tpl": "README.en.tpl.md", "summary": "summary_en", "view": "Read", "archived": " (archived)",
+           "head": "| Project | Stars | Last 7 days | Created | License | Summary | Report |", "sep": ": ",
+           "lic": {"NOASSERTION": "Custom", "无": "None"}},
+}
 
 
 def growth(days=7):
@@ -180,37 +190,37 @@ def growth(days=7):
 def render():
     skills = load(DATA / "skills.json", {})
     cats = load(DATA / "categories.json", {})
-    unknown = {s["category"] for s in skills.values()} - set(cats)
-    if unknown:
-        sys.exit(f"未知分类: {unknown}")
+    bad = [n for n, s in skills.items()
+           if s.get("category") not in cats or not s.get("summary") or not s.get("summary_en")]
+    if bad:
+        sys.exit(f"缺少有效的 category、summary 或 summary_en: {bad}")
     delta = growth()
-    esc = lambda s: s.replace("|", "\\|").replace("\n", " ")
-
-    def table(items):
-        out = ["| 项目 | Star | 近 7 天 | 创建 | 许可证 | 一句话 | 报告 |", "|---|--:|--:|---|---|---|---|"]
-        for n, s in items:
-            d = f"{delta[n]:+,}" if n in delta else "–"
-            rep = report_path(n)
-            link = f"[查看]({rep})" if (ROOT / rep).exists() else "–"
-            flag = "（已归档）" if s.get("archived") else ""
-            lic = {"NOASSERTION": "自定义"}.get(s["license"], s["license"])
-            out.append(f"| [{n}](https://github.com/{n}){flag} | {s['stars']:,} | {d} | {s['created']} | {lic} | {esc(s['summary'])} | {link} |")
-        return out
-
     items = sorted(skills.items(), key=lambda x: -x[1]["stars"])
-    lines = []
-    for key, title in cats.items():
-        sub = [i for i in items if i[1]["category"] == key]
-        if sub:
-            lines += [f"### {title}", "", *table(sub), ""]
     newest = sorted(items, key=lambda x: (x[1]["added"], x[1]["stars"]), reverse=True)[:10]
-    recent = [f"- {s['added']} [{n}](https://github.com/{n})：{s['summary']}" for n, s in newest]
-    tpl = (ROOT / "scripts" / "README.tpl.md").read_text("utf-8")
-    out = (tpl.replace("{{count}}", str(len(skills))).replace("{{date}}", str(TODAY))
-              .replace("{{recent}}", "\n".join(recent)).replace("{{tables}}", "\n".join(lines).rstrip()))
-    (ROOT / "README.md").write_text(out, "utf-8")
-    backlog = [n for n, _ in items if not (ROOT / report_path(n)).exists()]
-    print(f"README.md 已生成，共 {len(skills)} 个项目，{len(backlog)} 个待写报告")
+
+    for lang, t in TEXT.items():
+        def row(n, s):
+            d = f"{delta[n]:+,}" if n in delta else "–"
+            rep = report_path(n, lang)
+            link = f"[{t['view']}]({rep})" if (ROOT / rep).exists() else "–"
+            text = s[t["summary"]].replace("|", "\\|").replace("\n", " ")
+            return (f"| [{n}](https://github.com/{n}){t['archived'] if s.get('archived') else ''} | {s['stars']:,} | {d} "
+                    f"| {s['created']} | {t['lic'].get(s['license'], s['license'])} | {text} | {link} |")
+
+        lines = []
+        for key, title in cats.items():
+            sub = [row(n, s) for n, s in items if s["category"] == key]
+            if sub:
+                lines += [f"### {title[lang]}", "", t["head"], "|---|--:|--:|---|---|---|---|", *sub, ""]
+        recent = [f"- {s['added']} [{n}](https://github.com/{n}){t['sep']}{s[t['summary']]}" for n, s in newest]
+        out = (ROOT / "scripts" / t["tpl"]).read_text("utf-8")
+        for k, v in {"count": str(len(skills)), "date": str(TODAY), "recent": "\n".join(recent),
+                     "tables": "\n".join(lines).rstrip()}.items():
+            out = out.replace("{{" + k + "}}", v)
+        (ROOT / t["out"]).write_text(out, "utf-8")
+
+    backlog = [n for n, _ in items if not all((ROOT / report_path(n, g)).exists() for g in TEXT)]
+    print(f"README 中英文版已生成，共 {len(skills)} 个项目，{len(backlog)} 个待写报告（中英文都有才算完成）")
     print("待写报告（按 star 排序，前 10）:", ", ".join(backlog[:10]) or "无")
 
 

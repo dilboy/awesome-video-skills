@@ -1,5 +1,7 @@
 # remotion-dev/skills
 
+简体中文 | [English](en/remotion-dev__skills.md)
+
 > **用 Remotion 就该装的官方 Skill。** 商用注意两层授权。
 
 [GitHub](https://github.com/remotion-dev/skills) · 分类：代码生成视频与动效 · 研究日期：2026-12-24

@@ -1,5 +1,7 @@
 # zenstory-ai/drama-skills
 
+简体中文 | [English](en/zenstory-ai__drama-skills.md)
+
 > **短剧漫剧全流程首选。** 从点子一直做到成片。
 
 [GitHub](https://github.com/zenstory-ai/drama-skills) · 分类：AI 生成、短剧与提示词 · 研究日期：2026-12-24

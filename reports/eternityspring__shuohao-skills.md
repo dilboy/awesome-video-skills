@@ -1,5 +1,7 @@
 # eternityspring/shuohao-skills
 
+简体中文 | [English](en/eternityspring__shuohao-skills.md)
+
 > **短剧前期设计最严谨的一套。** 不含生成和剪辑。
 
 [GitHub](https://github.com/eternityspring/shuohao-skills) · 分类：AI 生成、短剧与提示词 · 研究日期：2026-12-24

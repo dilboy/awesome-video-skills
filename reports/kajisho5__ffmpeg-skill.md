@@ -1,5 +1,7 @@
 # kajisho5/ffmpeg-skill
 
+简体中文 | [English](en/kajisho5__ffmpeg-skill.md)
+
 > **最稳的本地处理工具箱。** 不联网、不要 key，适合敏感素材。
 
 [GitHub](https://github.com/kajisho5/ffmpeg-skill) · 分类：剪辑与后期 · 研究日期：2026-12-24

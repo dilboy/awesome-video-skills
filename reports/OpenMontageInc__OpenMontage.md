@@ -1,5 +1,7 @@
 # OpenMontageInc/OpenMontage
 
+简体中文 | [English](en/OpenMontageInc__OpenMontage.md)
+
 > **覆盖面最广，也最重。** 适合当完整制作系统用，不适合随手做一条短片。
 
 [GitHub](https://github.com/OpenMontageInc/OpenMontage) · 分类：AI 生成、短剧与提示词 · 研究日期：2026-12-24

@@ -1,5 +1,7 @@
 # doorlessai/stickman-video-director
 
+简体中文 | [English](en/doorlessai__stickman-video-director.md)
+
 > **无真人出镜频道的专用工具。** 风格垂直，流程成熟。
 
 [GitHub](https://github.com/doorlessai/stickman-video-director) · 分类：代码生成视频与动效 · 研究日期：2026-12-24

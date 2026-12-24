@@ -1,5 +1,7 @@
 # alchaincyf/huashu-art-motion
 
+简体中文 | [English](en/alchaincyf__huashu-art-motion.md)
+
 > **中文创作者做艺术风格动画的优选。**
 
 [GitHub](https://github.com/alchaincyf/huashu-art-motion) · 分类：代码生成视频与动效 · 研究日期：2026-12-24

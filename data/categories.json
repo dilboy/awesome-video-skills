@@ -1,9 +1,30 @@
 {
-  "code": "代码生成视频与动效",
-  "edit": "剪辑与后期",
-  "gen": "AI 生成、短剧与提示词",
-  "analyze": "看懂与拆解视频",
-  "ops": "选题与频道运营",
-  "app": "自带 Skill 的视频平台与应用",
-  "list": "索引合集"
+  "code": {
+    "zh": "代码生成视频与动效",
+    "en": "Code-rendered video and motion graphics"
+  },
+  "edit": {
+    "zh": "剪辑与后期",
+    "en": "Editing and post-production"
+  },
+  "gen": {
+    "zh": "AI 生成、短剧与提示词",
+    "en": "AI generation, short drama and prompting"
+  },
+  "analyze": {
+    "zh": "看懂与拆解视频",
+    "en": "Watching and reverse-engineering video"
+  },
+  "ops": {
+    "zh": "选题与频道运营",
+    "en": "Topic research and channel growth"
+  },
+  "app": {
+    "zh": "自带 Skill 的视频平台与应用",
+    "en": "Video apps and platforms that ship a skill"
+  },
+  "list": {
+    "zh": "索引合集",
+    "en": "Curated lists"
+  }
 }

@@ -1,5 +1,7 @@
 # latent-spaces/brag
 
+简体中文 | [English](en/latent-spaces__brag.md)
+
 > **上手最快。** 项目写完，一句话出一条发布视频。
 
 [GitHub](https://github.com/latent-spaces/brag) · 分类：代码生成视频与动效 · 研究日期：2026-12-24

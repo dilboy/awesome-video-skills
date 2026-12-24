@@ -1,5 +1,7 @@
 # heygen-com/hyperframes
 
+简体中文 | [English](en/heygen-com__hyperframes.md)
+
 > **首选底座。** 清单里工程投入最大的一个，多个热门 Skill 直接建在它上面。
 
 [GitHub](https://github.com/heygen-com/hyperframes) · 分类：代码生成视频与动效 · 研究日期：2026-12-24

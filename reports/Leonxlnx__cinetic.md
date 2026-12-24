@@ -1,5 +1,7 @@
 # Leonxlnx/cinetic
 
+简体中文 | [English](en/Leonxlnx__cinetic.md)
+
 > **审美要求最高的发布片 Skill。** 比 brag 慢，但可控得多。
 
 [GitHub](https://github.com/Leonxlnx/cinetic) · 分类：代码生成视频与动效 · 研究日期：2026-12-24

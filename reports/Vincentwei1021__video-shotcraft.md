@@ -1,5 +1,7 @@
 # Vincentwei1021/video-shotcraft
 
+简体中文 | [English](en/Vincentwei1021__video-shotcraft.md)
+
 > **做产品宣传片的首选，对国内创作者尤其友好。**
 
 [GitHub](https://github.com/Vincentwei1021/video-shotcraft) · 分类：代码生成视频与动效 · 研究日期：2026-12-24

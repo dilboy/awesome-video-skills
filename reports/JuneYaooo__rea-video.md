@@ -1,5 +1,7 @@
 # JuneYaooo/rea-video
 
+简体中文 | [English](en/JuneYaooo__rea-video.md)
+
 > **拆解爆款的首选。** 能判断每个镜头是拍的、AI 生成的还是代码做的。
 
 [GitHub](https://github.com/JuneYaooo/rea-video) · 分类：看懂与拆解视频 · 研究日期：2026-12-24

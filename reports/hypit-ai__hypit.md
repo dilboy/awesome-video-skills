@@ -1,5 +1,7 @@
 # hypit-ai/hypit
 
+简体中文 | [English](en/hypit-ai__hypit.md)
+
 > **批量做变体的利器，商用前先读许可证。**
 
 [GitHub](https://github.com/hypit-ai/hypit) · 分类：AI 生成、短剧与提示词 · 研究日期：2026-12-24

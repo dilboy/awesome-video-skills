@@ -1,5 +1,7 @@
 # browser-use/video-use
 
+简体中文 | [English](en/browser-use__video-use.md)
+
 > **剪口播和实拍素材的首选，也是最值得读源码的一个。** 只有 36 个文件，思路却很完整。
 
 [GitHub](https://github.com/browser-use/video-use) · 分类：剪辑与后期 · 研究日期：2026-12-24

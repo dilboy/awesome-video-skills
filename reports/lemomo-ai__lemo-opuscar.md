@@ -1,5 +1,7 @@
 # lemomo-ai/lemo-opuscar
 
+简体中文 | [English](en/lemomo-ai__lemo-opuscar.md)
+
 > **风格最全的全代码出片库。** 个人创作很合适，商用要先看文档授权。
 
 [GitHub](https://github.com/lemomo-ai/lemo-opuscar) · 分类：代码生成视频与动效 · 研究日期：2026-12-24

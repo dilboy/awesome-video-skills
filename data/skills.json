@@ -2,9 +2,10 @@
   "heygen-com/hyperframes": {
     "category": "code",
     "summary": "HeyGen 开源的 HTML 转 MP4 框架，附全套官方 Skill",
+    "summary_en": "HeyGen's open-source HTML-to-MP4 framework with a full official skill set",
     "added": "2026-12-24",
-    "stars": 113233,
-    "forks": 10678,
+    "stars": 113242,
+    "forks": 10681,
     "open_issues": 329,
     "created": "2026-03-10",
     "pushed": "2026-12-24",
@@ -15,8 +16,9 @@
   "lemomo-ai/lemo-opuscar": {
     "category": "code",
     "summary": "99 种影片风格库，选风格后由 Agent 全代码出片",
+    "summary_en": "Library of 99 film styles; pick one and the agent makes the film in code",
     "added": "2026-12-24",
-    "stars": 32800,
+    "stars": 32809,
     "forks": 4359,
     "open_issues": 5,
     "created": "2026-09-26",
@@ -28,9 +30,10 @@
   "Vincentwei1021/video-shotcraft": {
     "category": "code",
     "summary": "产品宣传片：150 个镜头配方 + Remotion，可导出剪映草稿",
+    "summary_en": "Product promos: 150 shot recipes on Remotion, with JianYing draft export",
     "added": "2026-12-24",
-    "stars": 28766,
-    "forks": 2619,
+    "stars": 28769,
+    "forks": 2620,
     "open_issues": 10,
     "created": "2026-07-19",
     "pushed": "2026-12-24",
@@ -41,8 +44,9 @@
   "latent-spaces/brag": {
     "category": "code",
     "summary": "一条命令把当前项目做成短发布视频",
+    "summary_en": "One command turns the current project into a short launch video",
     "added": "2026-12-24",
-    "stars": 24790,
+    "stars": 24791,
     "forks": 1940,
     "open_issues": 9,
     "created": "2026-06-16",
@@ -54,9 +58,10 @@
   "greensock/gsap-skills": {
     "category": "code",
     "summary": "GSAP 官方动画 Skill，教 Agent 正确使用其 API",
+    "summary_en": "Official GSAP skills that teach agents to use its API correctly",
     "added": "2026-12-24",
-    "stars": 20394,
-    "forks": 1383,
+    "stars": 20396,
+    "forks": 1384,
     "open_issues": 25,
     "created": "2026-03-04",
     "pushed": "2026-07-29",
@@ -67,8 +72,9 @@
   "patch-gg/pixelfx": {
     "category": "code",
     "summary": "244 个代码实现的像素特效，附制作新特效的 Skill",
+    "summary_en": "244 pixel effects in code, plus a skill for making new ones",
     "added": "2026-12-24",
-    "stars": 13959,
+    "stars": 13960,
     "forks": 1735,
     "open_issues": 26,
     "created": "2026-10-30",
@@ -80,9 +86,10 @@
   "doorlessai/stickman-video-director": {
     "category": "code",
     "summary": "脚本转火柴人动画，20 种风格，支持模型或代码两种引擎",
+    "summary_en": "Script to stickman animation in 20 styles, via video models or code",
     "added": "2026-12-24",
-    "stars": 13488,
-    "forks": 2220,
+    "stars": 13499,
+    "forks": 2221,
     "open_issues": 0,
     "created": "2026-08-03",
     "pushed": "2026-12-24",
@@ -93,9 +100,10 @@
   "Leonxlnx/cinetic": {
     "category": "code",
     "summary": "发布片与动效设计：脚本、动画、配乐、成片检查",
+    "summary_en": "Launch films and motion design: script, animation, music, export checks",
     "added": "2026-12-24",
-    "stars": 12075,
-    "forks": 752,
+    "stars": 12088,
+    "forks": 754,
     "open_issues": 61,
     "created": "2026-09-28",
     "pushed": "2026-12-19",
@@ -106,9 +114,10 @@
   "remotion-dev/skills": {
     "category": "code",
     "summary": "Remotion 官方 Skill 集：创建、字幕、地图、渲染等",
+    "summary_en": "Official Remotion skills: create, captions, maps, render and more",
     "added": "2026-12-24",
-    "stars": 10160,
-    "forks": 1160,
+    "stars": 10162,
+    "forks": 1161,
     "open_issues": 31,
     "created": "2026-01-19",
     "pushed": "2026-12-21",
@@ -119,6 +128,7 @@
   "alchaincyf/huashu-art-motion": {
     "category": "code",
     "summary": "花叔出品，36 种艺术风格 + 9 种解说动画语法",
+    "summary_en": "36 art styles and 9 explainer animation grammars, by Huashu",
     "added": "2026-12-24",
     "stars": 9039,
     "forks": 880,
@@ -132,8 +142,9 @@
   "mromidev/claude-animated-shorts": {
     "category": "code",
     "summary": "用 three.js + Remotion 做 2D 角色 3D 场景的故事短片",
+    "summary_en": "Story shorts with 2D characters in a 3D world, using three.js and Remotion",
     "added": "2026-12-24",
-    "stars": 7626,
+    "stars": 7627,
     "forks": 1516,
     "open_issues": 41,
     "created": "2026-11-01",
@@ -145,6 +156,7 @@
   "geeklee/srt-whiteboard-animation": {
     "category": "code",
     "summary": "SRT 字幕转流式笔迹白板手绘动画",
+    "summary_en": "SRT subtitles to hand-drawn whiteboard animation with flowing strokes",
     "added": "2026-12-24",
     "stars": 6268,
     "forks": 954,
@@ -158,8 +170,9 @@
   "doorlessai/explainer-video": {
     "category": "code",
     "summary": "复刻 100 多个 YouTube 解说与动画频道的视觉风格",
+    "summary_en": "Recreates the visual styles of 100+ YouTube explainer and animation channels",
     "added": "2026-12-24",
-    "stars": 6037,
+    "stars": 6043,
     "forks": 957,
     "open_issues": 3,
     "created": "2026-12-06",
@@ -171,6 +184,7 @@
   "nexu-io/html-video": {
     "category": "code",
     "summary": "HTML/CSS/数据转 MP4，可更换渲染引擎，附模板",
+    "summary_en": "HTML/CSS/data to MP4 with swappable render engines and templates",
     "added": "2026-12-24",
     "stars": 5057,
     "forks": 621,
@@ -184,6 +198,7 @@
   "LottieFiles/motion-design-skill": {
     "category": "code",
     "summary": "LottieFiles 出品的动效设计原则：节奏、缓动、编排",
+    "summary_en": "Motion design principles from LottieFiles: timing, easing, choreography",
     "added": "2026-12-24",
     "stars": 4973,
     "forks": 407,
@@ -197,6 +212,7 @@
   "Vincentwei1021/anything2explainer": {
     "category": "code",
     "summary": "输入主题，输出带旁白的黑底动效解说片",
+    "summary_en": "Topic in, narrated black-canvas motion explainer out",
     "added": "2026-12-24",
     "stars": 4267,
     "forks": 537,
@@ -210,6 +226,7 @@
   "bangtutorial/bang-motion": {
     "category": "code",
     "summary": "浏览器动效：片头、宣传、动态排版与 7 种解说风格",
+    "summary_en": "Browser motion graphics: openers, promos, kinetic type, 7 explainer styles",
     "added": "2026-12-24",
     "stars": 3927,
     "forks": 476,
@@ -223,6 +240,7 @@
   "alchaincyf/huashu-motion": {
     "category": "code",
     "summary": "花叔出品的产品宣传片 Skill，含作曲，可指着画面修改",
+    "summary_en": "Product launch films by Huashu; composes music, edit by pointing at the frame",
     "added": "2026-12-24",
     "stars": 3846,
     "forks": 402,
@@ -236,8 +254,9 @@
   "artemnovitckii/claude-animation-skills": {
     "category": "code",
     "summary": "16 个 Reels 动画 Skill：PS2、Sims、Vox、低多边形等风格",
+    "summary_en": "16 animation skills for reels: PS2, Sims, Vox, low-poly and more",
     "added": "2026-12-24",
-    "stars": 3771,
+    "stars": 3772,
     "forks": 561,
     "open_issues": 10,
     "created": "2026-11-01",
@@ -249,6 +268,7 @@
   "Alisa0808/vox-director": {
     "category": "code",
     "summary": "主题转 Vox 风格纸片拼贴解说片，依赖 Atlas Cloud",
+    "summary_en": "Topic to Vox-style paper-collage explainer; relies on Atlas Cloud",
     "added": "2026-12-24",
     "stars": 3736,
     "forks": 478,
@@ -262,8 +282,9 @@
   "iart-ai/motion-skills": {
     "category": "code",
     "summary": "56 个动效 Skill：动态排版、数据可视化、解说、短视频",
+    "summary_en": "56 motion skills: kinetic type, data viz, explainers, short video",
     "added": "2026-12-24",
-    "stars": 3636,
+    "stars": 3637,
     "forks": 438,
     "open_issues": 4,
     "created": "2026-06-22",
@@ -275,6 +296,7 @@
   "sarpstar/cinecode": {
     "category": "code",
     "summary": "纯代码制作短片、长视频、广告、解说和 MV",
+    "summary_en": "Shorts, long videos, ads, explainers and music videos made purely in code",
     "added": "2026-12-24",
     "stars": 3632,
     "forks": 597,
@@ -288,8 +310,9 @@
   "cth9191/animate": {
     "category": "code",
     "summary": "单文件 canvas 程序化动画，分故事、画风、分镜三步确认",
+    "summary_en": "Single-file canvas animation with story, look and storyboard check-ins",
     "added": "2026-12-24",
-    "stars": 3107,
+    "stars": 3108,
     "forks": 375,
     "open_issues": 8,
     "created": "2026-10-04",
@@ -301,8 +324,9 @@
   "vibe-motion/skills": {
     "category": "code",
     "summary": "vibe motion 动效 Skill 集",
+    "summary_en": "A set of agent skills for vibe motion",
     "added": "2026-12-24",
-    "stars": 3060,
+    "stars": 3061,
     "forks": 165,
     "open_issues": 0,
     "created": "2026-03-17",
@@ -314,8 +338,9 @@
   "Vincentwei1021/video-talkcraft": {
     "category": "code",
     "summary": "口播驱动的解说片，动效与配音逐词同步",
+    "summary_en": "Voiceover-driven explainers with motion synced word by word",
     "added": "2026-12-24",
-    "stars": 2959,
+    "stars": 2960,
     "forks": 293,
     "open_issues": 4,
     "created": "2026-08-22",
@@ -327,6 +352,7 @@
   "gnipbao/story-to-handdrawn-video": {
     "category": "code",
     "summary": "中文故事文案或图片转手绘日记漫画动画（无声轨）",
+    "summary_en": "Chinese stories or images to hand-drawn diary comics (no audio track)",
     "added": "2026-12-24",
     "stars": 2641,
     "forks": 361,
@@ -340,8 +366,9 @@
   "Tejashmakwana/motionmaxxing": {
     "category": "code",
     "summary": "提升动效质感，减少 AI 模板味",
+    "summary_en": "Raises motion quality and removes the AI-template look",
     "added": "2026-12-24",
-    "stars": 2393,
+    "stars": 2394,
     "forks": 257,
     "open_issues": 5,
     "created": "2026-10-06",
@@ -353,6 +380,7 @@
   "Moh4696/cinematic-skill": {
     "category": "code",
     "summary": "全代码制作带旁白的电影感影片",
+    "summary_en": "Narrated cinematic films built entirely from code",
     "added": "2026-12-24",
     "stars": 2238,
     "forks": 389,
@@ -366,6 +394,7 @@
   "pyang5166/gbro-collage-broll": {
     "category": "code",
     "summary": "半调纸拼贴 B-roll，三道人工审批，用 Gemini Omni Flash 做首尾帧动画",
+    "summary_en": "Halftone paper-collage B-roll with three approval gates, animated by Gemini Omni Flash",
     "added": "2026-12-24",
     "stars": 2188,
     "forks": 192,
@@ -379,6 +408,7 @@
   "XiaoyeCodes/code-animation-prompts": {
     "category": "code",
     "summary": "341 种代码动画风格提示词与参考帧，封装为 Skill",
+    "summary_en": "341 code-animation style prompts with reference frames, packaged as a skill",
     "added": "2026-12-24",
     "stars": 2187,
     "forks": 392,
@@ -392,6 +422,7 @@
   "HeyChengC/vibe-knowledge-film": {
     "category": "code",
     "summary": "抖音知识短片：拆解画风、分镜、配音效",
+    "summary_en": "Douyin-style knowledge shorts: style analysis, storyboard, sound effects",
     "added": "2026-12-24",
     "stars": 2110,
     "forks": 175,
@@ -405,6 +436,7 @@
   "haidrrrry/claude-remotion-skill": {
     "category": "code",
     "summary": "教 Claude 用 Remotion 创建和编辑动效视频",
+    "summary_en": "Teaches Claude to create and edit motion graphics with Remotion",
     "added": "2026-12-24",
     "stars": 1969,
     "forks": 260,
@@ -418,6 +450,7 @@
   "Barty-Bart/motion-graphics": {
     "category": "code",
     "summary": "6 个动效图形 Skill",
+    "summary_en": "Six motion-graphics skills",
     "added": "2026-12-24",
     "stars": 1937,
     "forks": 249,
@@ -431,6 +464,7 @@
   "Agents365-ai/video-podcast-maker": {
     "category": "code",
     "summary": "主题转带旁白的解说视频",
+    "summary_en": "Topic to narrated explainer video",
     "added": "2026-12-24",
     "stars": 1763,
     "forks": 185,
@@ -444,6 +478,7 @@
   "vincentsch/explainroo": {
     "category": "code",
     "summary": "解说片与产品演示，本地语音 + 逐词对时 + canvas 渲染",
+    "summary_en": "Explainers and product demos: local voice, word timing, canvas renderer",
     "added": "2026-12-24",
     "stars": 1729,
     "forks": 196,
@@ -457,6 +492,7 @@
   "echris6/motion-video-kit": {
     "category": "code",
     "summary": "商业视频套件，含独立评审循环与质量标准",
+    "summary_en": "Business video kit with an independent critic loop and a quality bar",
     "added": "2026-12-24",
     "stars": 1542,
     "forks": 136,
@@ -470,6 +506,7 @@
   "adithya-s-k/manim_skill": {
     "category": "code",
     "summary": "用 Manim 制作 3Blue1Brown 风格动画",
+    "summary_en": "3Blue1Brown-style animations with Manim",
     "added": "2026-12-24",
     "stars": 1468,
     "forks": 119,
@@ -483,8 +520,9 @@
   "zhenbai123/GPT-code-video-skills": {
     "category": "code",
     "summary": "多模型通用的代码生成视频技能包",
+    "summary_en": "Code-to-video skill pack that works across many models",
     "added": "2026-12-24",
-    "stars": 1400,
+    "stars": 1404,
     "forks": 170,
     "open_issues": 4,
     "created": "2026-12-12",
@@ -496,8 +534,9 @@
   "andyhuo520/vibe-knowledge": {
     "category": "code",
     "summary": "一个知识点转成有旁白、有出处的知识短片",
+    "summary_en": "One piece of knowledge to a narrated, sourced short film",
     "added": "2026-12-24",
-    "stars": 1256,
+    "stars": 1257,
     "forks": 167,
     "open_issues": 1,
     "created": "2026-10-28",
@@ -509,6 +548,7 @@
   "charlie947/motion-graphics-skills": {
     "category": "code",
     "summary": "13 个发布级动效 Skill，每帧均由代码绘制",
+    "summary_en": "13 launch-grade motion skills; every frame is code",
     "added": "2026-12-24",
     "stars": 1124,
     "forks": 148,
@@ -522,6 +562,7 @@
   "feicaiclub/video-spec-builder": {
     "category": "code",
     "summary": "把想法追问成精确到秒的分镜规格，交给 HyperFrames 渲染",
+    "summary_en": "Turns an idea into a to-the-second storyboard spec for HyperFrames",
     "added": "2026-12-24",
     "stars": 1111,
     "forks": 130,
@@ -535,6 +576,7 @@
   "fahniazz/shorts-studio-skills": {
     "category": "code",
     "summary": "竖屏短片：3D 动画、Minecraft 故事、逐词字幕",
+    "summary_en": "Vertical shorts: 3D animation, Minecraft stories, word-synced captions",
     "added": "2026-12-24",
     "stars": 1075,
     "forks": 146,
@@ -548,6 +590,7 @@
   "rossark0/rossark-motion-skill": {
     "category": "code",
     "summary": "把任意 SVG 变成 60 fps 动画",
+    "summary_en": "Turns any SVG into a 60 fps animation",
     "added": "2026-12-24",
     "stars": 1064,
     "forks": 92,
@@ -561,6 +604,7 @@
   "op7418/guizang-product-video-skill": {
     "category": "code",
     "summary": "归藏出品，复用真实产品组件制作更新宣传片",
+    "summary_en": "Update promos built from your real product components, by Guizang",
     "added": "2026-12-24",
     "stars": 1028,
     "forks": 81,
@@ -574,6 +618,7 @@
   "JamesDimachkie/make-the-film": {
     "category": "code",
     "summary": "按开放式需求制作音画同步的短片",
+    "summary_en": "Short films with synced picture and sound from an open brief",
     "added": "2026-12-24",
     "stars": 1000,
     "forks": 104,
@@ -587,9 +632,10 @@
   "browser-use/video-use": {
     "category": "edit",
     "summary": "对话式剪辑原始素材：去口误、调色、字幕、动画叠加",
+    "summary_en": "Edit raw footage by chat: cut fillers, grade, caption, animate",
     "added": "2026-12-24",
-    "stars": 32716,
-    "forks": 3746,
+    "stars": 32717,
+    "forks": 3747,
     "open_issues": 169,
     "created": "2026-04-12",
     "pushed": "2026-10-08",
@@ -600,8 +646,9 @@
   "kajisho5/ffmpeg-skill": {
     "category": "edit",
     "summary": "41 个本地 FFmpeg 工具，带校验与 MCP，无需 API key",
+    "summary_en": "41 local FFmpeg tools with verification and MCP; no API keys",
     "added": "2026-12-24",
-    "stars": 18652,
+    "stars": 18653,
     "forks": 1415,
     "open_issues": 30,
     "created": "2026-09-03",
@@ -613,6 +660,7 @@
   "nateherkai/herk-edit-kit": {
     "category": "edit",
     "summary": "基于转录稿剪视频和 Shorts 的 Skill 套件",
+    "summary_en": "Transcript-driven editing skills for videos and Shorts",
     "added": "2026-12-24",
     "stars": 3779,
     "forks": 820,
@@ -626,8 +674,9 @@
   "0xsline/OpenChatCut": {
     "category": "edit",
     "summary": "开源对话式多轨剪辑器，自带 Skill 与 MCP",
+    "summary_en": "Open-source conversational multi-track editor with skills and MCP",
     "added": "2026-12-24",
-    "stars": 3759,
+    "stars": 3760,
     "forks": 587,
     "open_issues": 15,
     "created": "2026-07-15",
@@ -639,6 +688,7 @@
   "Agentchengfeng/chengfeng-videocut-skills": {
     "category": "edit",
     "summary": "中文口播剪辑：修字、五轮找口误、人工复核",
+    "summary_en": "Chinese talking-head editing: fix words, five passes for slips, human review",
     "added": "2026-12-24",
     "stars": 3343,
     "forks": 414,
@@ -652,6 +702,7 @@
   "cclank/lanshu-create-ai-presenter-video": {
     "category": "edit",
     "summary": "脚本 + 授权主播图，生成经校验的 AI 主播视频",
+    "summary_en": "Script plus an authorized presenter image to a verified AI presenter video",
     "added": "2026-12-24",
     "stars": 3164,
     "forks": 468,
@@ -665,6 +716,7 @@
   "andyhuo520/digital-human-koubo": {
     "category": "edit",
     "summary": "单张照片生成数字人口播，含 5 种剪辑风格",
+    "summary_en": "Digital-human talking heads from one photo, with 5 editing styles",
     "added": "2026-12-24",
     "stars": 2463,
     "forks": 541,
@@ -678,6 +730,7 @@
   "op7418/Youtube-clipper-skill": {
     "category": "edit",
     "summary": "归藏出品的 YouTube 视频切片 Skill",
+    "summary_en": "YouTube clipping skill by Guizang",
     "added": "2026-12-24",
     "stars": 2459,
     "forks": 345,
@@ -691,6 +744,7 @@
   "JimLiu/baocut": {
     "category": "edit",
     "summary": "宝玉出品：转录、字幕、翻译、配音、剪辑，时间线可编辑",
+    "summary_en": "Transcribe, subtitle, translate, dub and cut on an editable timeline, by Baoyu",
     "added": "2026-12-24",
     "stars": 2017,
     "forks": 215,
@@ -704,6 +758,7 @@
   "veedstudio/open-edit": {
     "category": "edit",
     "summary": "VEED 开源的 Agent 剪辑流水线：字幕、动效、渲染",
+    "summary_en": "VEED's open-source agent editing pipeline: subtitles, motion, render",
     "added": "2026-12-24",
     "stars": 1893,
     "forks": 125,
@@ -717,6 +772,7 @@
   "konlu/story-studio": {
     "category": "edit",
     "summary": "从选题到剪映草稿的一站式短视频 Skill",
+    "summary_en": "From topic to JianYing draft, end-to-end short-video skill",
     "added": "2026-12-24",
     "stars": 1880,
     "forks": 378,
@@ -730,6 +786,7 @@
   "Vibha-Ramprakash/claude-video-effects": {
     "category": "edit",
     "summary": "56 个口播特效：人脸跟踪、人后图层等",
+    "summary_en": "56 talking-head effects: face tracking, behind-the-head layers and more",
     "added": "2026-12-24",
     "stars": 1668,
     "forks": 389,
@@ -743,8 +800,9 @@
   "kurbaitaev/ghost-editor": {
     "category": "edit",
     "summary": "MIT 协议的视频剪辑 Skill",
+    "summary_en": "MIT-licensed video editing skill",
     "added": "2026-12-24",
-    "stars": 1551,
+    "stars": 1552,
     "forks": 272,
     "open_issues": 9,
     "created": "2026-09-24",
@@ -756,8 +814,9 @@
   "adunext/adu-motion-video": {
     "category": "edit",
     "summary": "阿杜的 AI 剪辑 Skill，模板采用 .motion 格式",
+    "summary_en": "A-Du's AI editing skill with templates in the .motion format",
     "added": "2026-12-24",
-    "stars": 1301,
+    "stars": 1303,
     "forks": 149,
     "open_issues": 3,
     "created": "2026-09-28",
@@ -769,6 +828,7 @@
   "ChatCut-Inc/agent-plugin": {
     "category": "edit",
     "summary": "ChatCut 剪辑器官方 Agent 插件与 MCP",
+    "summary_en": "Official agent plugin and MCP server for the ChatCut editor",
     "added": "2026-12-24",
     "stars": 1223,
     "forks": 106,
@@ -782,6 +842,7 @@
   "shang-zhu/violin": {
     "category": "edit",
     "summary": "开源视频翻译 Skill",
+    "summary_en": "Open-source video translation skill",
     "added": "2026-12-24",
     "stars": 1099,
     "forks": 159,
@@ -795,8 +856,9 @@
   "OpenMontageInc/OpenMontage": {
     "category": "gen",
     "summary": "Agent 视频制作系统：调研、脚本、素材、剪辑、合成",
+    "summary_en": "Agentic video production: research, script, assets, editing, composition",
     "added": "2026-12-24",
-    "stars": 90800,
+    "stars": 90805,
     "forks": 12421,
     "open_issues": 418,
     "created": "2026-03-29",
@@ -808,10 +870,11 @@
   "hypit-ai/hypit": {
     "category": "gen",
     "summary": "克隆爆款视频为可复用工作流，批量换人换词出变体",
+    "summary_en": "Clones a viral video into a reusable workflow for batch variants",
     "added": "2026-12-24",
-    "stars": 33432,
+    "stars": 33433,
     "forks": 4018,
-    "open_issues": 145,
+    "open_issues": 144,
     "created": "2026-07-29",
     "pushed": "2026-12-24",
     "license": "NOASSERTION",
@@ -821,6 +884,7 @@
   "Emily2040/seedance-2.0": {
     "category": "gen",
     "summary": "Seedance 2.0 导演与提示词 Skill，多语言",
+    "summary_en": "Multilingual directing and prompting skill for Seedance 2.0",
     "added": "2026-12-24",
     "stars": 8697,
     "forks": 1259,
@@ -834,6 +898,7 @@
   "eternityspring/shuohao-skills": {
     "category": "gen",
     "summary": "AI 短剧前期七件套：大纲、角色、美术、剧本、分镜",
+    "summary_en": "Seven AI short-drama pre-production skills: outline, cast, art, script, storyboard",
     "added": "2026-12-24",
     "stars": 7977,
     "forks": 1131,
@@ -847,8 +912,9 @@
   "zenstory-ai/drama-skills": {
     "category": "gen",
     "summary": "短剧漫剧 12 个技能，从点子或原著到成片",
+    "summary_en": "12 short-drama skills, from an idea or novel to the finished cut",
     "added": "2026-12-24",
-    "stars": 6211,
+    "stars": 6212,
     "forks": 973,
     "open_issues": 2,
     "created": "2026-07-16",
@@ -860,9 +926,10 @@
   "scenario-labs/skills": {
     "category": "gen",
     "summary": "Scenario 官方技能包：选模型、先估价再生成",
+    "summary_en": "Scenario's official skills: pick a model, price it, then generate",
     "added": "2026-12-24",
-    "stars": 6047,
-    "forks": 553,
+    "stars": 6053,
+    "forks": 554,
     "open_issues": 63,
     "created": "2026-08-12",
     "pushed": "2026-12-23",
@@ -873,8 +940,9 @@
   "dexhunter/seedance2-skill": {
     "category": "gen",
     "summary": "Seedance 2.0 提示词 Skill",
+    "summary_en": "Prompting skill for Seedance 2.0",
     "added": "2026-12-24",
-    "stars": 4702,
+    "stars": 4703,
     "forks": 398,
     "open_issues": 3,
     "created": "2026-02-11",
@@ -886,6 +954,7 @@
   "lixiaoxiao9888-create/manju-laoli-skill": {
     "category": "gen",
     "summary": "漫剧全流程 Skill，带生成前成本门禁",
+    "summary_en": "Full motion-comic workflow with cost gates before generation",
     "added": "2026-12-24",
     "stars": 4147,
     "forks": 515,
@@ -899,6 +968,7 @@
   "digitalsamba/agent-video-toolkit": {
     "category": "gen",
     "summary": "脚本、配音、配乐、生成、渲染工具包，主打低成本开源模型",
+    "summary_en": "Script, voice, music, clips and render, focused on low-cost open models",
     "added": "2026-12-24",
     "stars": 3146,
     "forks": 548,
@@ -912,6 +982,7 @@
   "liangdabiao/Seedance2-Storyboard-Generator": {
     "category": "gen",
     "summary": "Seedance 2.0 剧情分镜生成器",
+    "summary_en": "Story and storyboard generator for Seedance 2.0",
     "added": "2026-12-24",
     "stars": 3129,
     "forks": 408,
@@ -925,6 +996,7 @@
   "songguoxs/seedance-prompt-skill": {
     "category": "gen",
     "summary": "Seedance 2.0 视频提示词 Skill",
+    "summary_en": "Video prompt skill for Seedance 2.0",
     "added": "2026-12-24",
     "stars": 3093,
     "forks": 324,
@@ -938,10 +1010,11 @@
   "ffroliva/gflow-cli": {
     "category": "gen",
     "summary": "Google Flow 的 CLI 与 MCP，调用 Veo 与 Omni 生成视频",
+    "summary_en": "CLI and MCP server for Google Flow, generating video with Veo and Omni",
     "added": "2026-12-24",
     "stars": 2546,
-    "forks": 320,
-    "open_issues": 96,
+    "forks": 323,
+    "open_issues": 97,
     "created": "2026-05-09",
     "pushed": "2026-12-24",
     "license": "MIT",
@@ -951,6 +1024,7 @@
   "dacnay816y62-hub/cinema-dna-21x9x3": {
     "category": "gen",
     "summary": "电影感画面、分镜与视频生成前期 Skill",
+    "summary_en": "Pre-production skill for cinematic stills, storyboards and video",
     "added": "2026-12-24",
     "stars": 1796,
     "forks": 162,
@@ -964,6 +1038,7 @@
   "0xsline/short-drama": {
     "category": "gen",
     "summary": "短剧剧本创作：选题、分集、自检、合规、出海",
+    "summary_en": "Short-drama screenwriting: concept, episodes, self-review, compliance, overseas",
     "added": "2026-12-24",
     "stars": 1784,
     "forks": 290,
@@ -977,6 +1052,7 @@
   "eternityspring/reelbench-skills": {
     "category": "gen",
     "summary": "AI 视频学习笔记与工具 Skill",
+    "summary_en": "Learning notes and tool skills for AI video",
     "added": "2026-12-24",
     "stars": 1299,
     "forks": 159,
@@ -990,6 +1066,7 @@
   "zhanghao123vip/ai-manju-skills": {
     "category": "gen",
     "summary": "21 个题材的 AI 漫剧全流程 Skill",
+    "summary_en": "AI motion-comic workflow skills for 21 genres",
     "added": "2026-12-24",
     "stars": 1200,
     "forks": 193,
@@ -1003,6 +1080,7 @@
   "beshuaxian/higgsfield-seedance2-jineng": {
     "category": "gen",
     "summary": "15 类 Seedance 2.0 × Higgsfield 提示词 Skill",
+    "summary_en": "15 kinds of prompt skills for Seedance 2.0 on Higgsfield",
     "added": "2026-12-24",
     "stars": 1121,
     "forks": 186,
@@ -1016,6 +1094,7 @@
   "masonmosen/muse-video-prompt-skill": {
     "category": "gen",
     "summary": "Muse Video 六段式提示词、生成与拼接流程",
+    "summary_en": "Six-part prompts, generation and stitching for Muse Video",
     "added": "2026-12-24",
     "stars": 1075,
     "forks": 175,
@@ -1029,6 +1108,7 @@
   "smixs/visual-skills": {
     "category": "gen",
     "summary": "影视导演 Skill：调度与蒙太奇，适配多种视频模型",
+    "summary_en": "Film-director skills: blocking and montage, with syntax for several video models",
     "added": "2026-12-24",
     "stars": 1014,
     "forks": 129,
@@ -1042,9 +1122,10 @@
   "blotato/contentskills": {
     "category": "gen",
     "summary": "内容创作套件：做视频、剪辑、写稿、发布",
+    "summary_en": "Content kit: make and edit videos, write scripts, publish",
     "added": "2026-12-24",
-    "stars": 1064,
-    "forks": 265,
+    "stars": 1065,
+    "forks": 266,
     "open_issues": 4,
     "created": "2026-11-21",
     "pushed": "2026-12-22",
@@ -1055,9 +1136,10 @@
   "bradautomates/claude-video": {
     "category": "analyze",
     "summary": "/watch：抽帧加转录，让 Agent 看懂视频",
+    "summary_en": "/watch: frames plus transcript so agents can understand a video",
     "added": "2026-12-24",
-    "stars": 24284,
-    "forks": 2708,
+    "stars": 24285,
+    "forks": 2709,
     "open_issues": 241,
     "created": "2026-04-24",
     "pushed": "2026-09-25",
@@ -1068,8 +1150,9 @@
   "JuneYaooo/rea-video": {
     "category": "analyze",
     "summary": "逐镜头判断实拍、AI 或代码制作，并给出复刻方案",
+    "summary_en": "Judges each shot as filmed, AI or code, and plans a remake",
     "added": "2026-12-24",
-    "stars": 21573,
+    "stars": 21578,
     "forks": 3020,
     "open_issues": 7,
     "created": "2026-10-29",
@@ -1081,10 +1164,11 @@
   "NiazMorshed2007/reanimate": {
     "category": "analyze",
     "summary": "逐帧逆向任意动画，并验证复刻结果动作一致",
+    "summary_en": "Reverse-engineers any animation frame by frame and checks the copy moves the same",
     "added": "2026-12-24",
     "stars": 4291,
     "forks": 447,
-    "open_issues": 14,
+    "open_issues": 15,
     "created": "2026-10-29",
     "pushed": "2026-10-31",
     "license": "MIT",
@@ -1094,6 +1178,7 @@
   "HUANGCHIHHUNGLeo/claude-real-video": {
     "category": "analyze",
     "summary": "按场景去重抽帧加转录，本地运行",
+    "summary_en": "Scene-aware deduplicated frames plus transcript, running locally",
     "added": "2026-12-24",
     "stars": 2467,
     "forks": 219,
@@ -1107,6 +1192,7 @@
   "edenfunf/reelmimic": {
     "category": "analyze",
     "summary": "克隆 2D 动画参考视频的节奏与镜头",
+    "summary_en": "Clones the pacing and shots of a 2D animation reference",
     "added": "2026-12-24",
     "stars": 2090,
     "forks": 145,
@@ -1120,6 +1206,7 @@
   "jordanrendric/claude-video-vision": {
     "category": "analyze",
     "summary": "抽帧加多模态音频分析的 Claude Code 插件",
+    "summary_en": "Claude Code plugin with frame extraction and multimodal audio analysis",
     "added": "2026-12-24",
     "stars": 1677,
     "forks": 204,
@@ -1133,6 +1220,7 @@
   "taoufik123-collab/claude-watch": {
     "category": "analyze",
     "summary": "转场抽帧、转录与结构化报告，重点分析前 10 秒钩子",
+    "summary_en": "Scene-change frames, transcript and a report focused on the first-10-second hook",
     "added": "2026-12-24",
     "stars": 1321,
     "forks": 254,
@@ -1146,9 +1234,10 @@
   "Jakeschincariol/youtube-agent-skill": {
     "category": "ops",
     "summary": "11 个 YouTube 运营 Skill：脚本、标题封面、留存分析",
+    "summary_en": "11 YouTube skills: scripts, titles and thumbnails, retention analysis",
     "added": "2026-12-24",
-    "stars": 11330,
-    "forks": 2971,
+    "stars": 11334,
+    "forks": 2974,
     "open_issues": 178,
     "created": "2026-09-16",
     "pushed": "2026-09-16",
@@ -1159,8 +1248,9 @@
   "TubeLabHQ/youtube-research-skills": {
     "category": "ops",
     "summary": "YouTube 选题研究：爆款、细分领域、竞品、评论",
+    "summary_en": "YouTube research: outliers, niches, competitors, comments",
     "added": "2026-12-24",
-    "stars": 1760,
+    "stars": 1761,
     "forks": 212,
     "open_issues": 0,
     "created": "2026-11-04",
@@ -1172,8 +1262,9 @@
   "AgriciDaniel/claude-youtube": {
     "category": "ops",
     "summary": "频道审计、视频 SEO、留存脚本、封面与内容策略",
+    "summary_en": "Channel audits, video SEO, retention scripts, thumbnails and strategy",
     "added": "2026-12-24",
-    "stars": 1145,
+    "stars": 1147,
     "forks": 218,
     "open_issues": 5,
     "created": "2026-03-05",
@@ -1185,8 +1276,9 @@
   "harry0703/MoneyPrinterTurbo": {
     "category": "app",
     "summary": "输入主题一键生成短视频的老牌应用，现自带 Skill",
+    "summary_en": "Established topic-to-short-video app that now ships a skill",
     "added": "2026-12-24",
-    "stars": 150646,
+    "stars": 150651,
     "forks": 24344,
     "open_issues": 121,
     "created": "2024-03-11",
@@ -1198,8 +1290,9 @@
   "HBAI-Ltd/Toonflow-app": {
     "category": "app",
     "summary": "短剧漫剧创作平台：剧本、分镜、角色与场景资产",
+    "summary_en": "Short-drama platform: script, storyboard, character and scene assets",
     "added": "2026-12-24",
-    "stars": 25164,
+    "stars": 25167,
     "forks": 4600,
     "open_issues": 4,
     "created": "2026-01-29",
@@ -1211,10 +1304,11 @@
   "zhouxiaoka/autoclip": {
     "category": "app",
     "summary": "本地优先的长视频自动切片工具，带 MCP",
+    "summary_en": "Local-first tool that clips long videos automatically, with MCP",
     "added": "2026-12-24",
-    "stars": 24975,
+    "stars": 24976,
     "forks": 3076,
-    "open_issues": 19,
+    "open_issues": 17,
     "created": "2025-07-08",
     "pushed": "2026-12-24",
     "license": "MIT",
@@ -1224,8 +1318,9 @@
   "nexu-io/openmotion": {
     "category": "app",
     "summary": "参考视频转可编辑动效图形，套用品牌规范",
+    "summary_en": "Reference video to editable motion graphics with your brand kit",
     "added": "2026-12-24",
-    "stars": 20818,
+    "stars": 20819,
     "forks": 2092,
     "open_issues": 178,
     "created": "2026-05-11",
@@ -1237,6 +1332,7 @@
   "chatfire-AI/huobao-drama": {
     "category": "app",
     "summary": "火宝短剧：从剧本到成片的一站式生成平台",
+    "summary_en": "Huobao Drama: one-stop short-drama generation from script to final cut",
     "added": "2026-12-24",
     "stars": 18635,
     "forks": 3465,
@@ -1250,6 +1346,7 @@
   "krillinai/OpenCreator": {
     "category": "app",
     "summary": "原 KrillinAI，视频翻译配音与创作工作台",
+    "summary_en": "Formerly KrillinAI: video translation, dubbing and creator workspace",
     "added": "2026-12-24",
     "stars": 15174,
     "forks": 1742,
@@ -1263,8 +1360,9 @@
   "HKUDS/ViMax": {
     "category": "app",
     "summary": "港大多智能体视频生成：导演、编剧、制片",
+    "summary_en": "Multi-agent video generation from HKU: director, screenwriter, producer",
     "added": "2026-12-24",
-    "stars": 13563,
+    "stars": 13564,
     "forks": 2067,
     "open_issues": 59,
     "created": "2025-03-30",
@@ -1276,9 +1374,10 @@
   "PopostAI/popost": {
     "category": "app",
     "summary": "把爆款视频或图文链接变成可编辑项目",
+    "summary_en": "Turns viral video or post links into editable projects",
     "added": "2026-12-24",
-    "stars": 10362,
-    "forks": 622,
+    "stars": 10372,
+    "forks": 623,
     "open_issues": 3,
     "created": "2026-11-19",
     "pushed": "2026-12-24",
@@ -1289,8 +1388,9 @@
   "openfilm/openfilm": {
     "category": "app",
     "summary": "把编程 Agent 变成视频 Agent，附配套编辑器",
+    "summary_en": "Turns a coding agent into a video agent, with matching editors",
     "added": "2026-12-24",
-    "stars": 11212,
+    "stars": 11214,
     "forks": 1158,
     "open_issues": 3,
     "created": "2026-10-04",
@@ -1302,8 +1402,9 @@
   "mutonby/openshorts": {
     "category": "app",
     "summary": "长视频转 9:16 短视频，AI 找精彩片段",
+    "summary_en": "Long video to 9:16 shorts, with AI moment detection",
     "added": "2026-12-24",
-    "stars": 10817,
+    "stars": 10818,
     "forks": 2311,
     "open_issues": 50,
     "created": "2025-12-19",
@@ -1315,6 +1416,7 @@
   "ArcReel/ArcReel": {
     "category": "app",
     "summary": "小说、剧本或商品素材转视频的 Agent 工作台",
+    "summary_en": "Agent workspace that turns novels, scripts or product assets into video",
     "added": "2026-12-24",
     "stars": 7795,
     "forks": 1514,
@@ -1328,8 +1430,9 @@
   "zhuyansen/awesome-claude-video-skills": {
     "category": "list",
     "summary": "Claude 视频 Skill 合集，带安全评级",
+    "summary_en": "List of Claude video skills with security grades",
     "added": "2026-12-24",
-    "stars": 4219,
+    "stars": 4221,
     "forks": 415,
     "open_issues": 72,
     "created": "2026-09-27",
@@ -1341,6 +1444,7 @@
   "UnderleveledBuilder/awesome-short-drama-skills": {
     "category": "list",
     "summary": "AI 短剧漫剧 Skill 精选",
+    "summary_en": "Selected AI short-drama and motion-comic skills",
     "added": "2026-12-24",
     "stars": 3714,
     "forks": 424,
@@ -1354,6 +1458,7 @@
   "LearnPrompt/awesome-seedance": {
     "category": "list",
     "summary": "Seedance 提示词案例库，案例可追溯到原帖",
+    "summary_en": "Seedance prompt cases traceable to the original posts",
     "added": "2026-12-24",
     "stars": 2920,
     "forks": 424,
@@ -1367,8 +1472,9 @@
   "waooAI/waoowaoo": {
     "category": "app",
     "summary": "全流程 AI 影视生产平台，附 Agent Skill",
+    "summary_en": "End-to-end AI film production platform with agent skills",
     "added": "2026-12-24",
-    "stars": 15129,
+    "stars": 15130,
     "forks": 3249,
     "open_issues": 145,
     "created": "2026-01-22",
@@ -1380,6 +1486,7 @@
   "shinyobjectz/raea": {
     "category": "app",
     "summary": "Render Anything：用一套引擎做视频、动效、3D 与游戏",
+    "summary_en": "Render Anything: one engine for video, motion, 3D and games",
     "added": "2026-12-24",
     "stars": 6539,
     "forks": 511,
@@ -1393,6 +1500,7 @@
   "yi1108/printfilm": {
     "category": "app",
     "summary": "AI 短视频营销与短剧创作平台",
+    "summary_en": "Platform for AI short-video marketing and short drama",
     "added": "2026-12-24",
     "stars": 7067,
     "forks": 835,
@@ -1406,8 +1514,9 @@
   "FireRedTeam/FireRed-OpenStoryline": {
     "category": "app",
     "summary": "自然语言驱动的 AI 剪辑 Agent",
+    "summary_en": "AI editing agent driven by natural language",
     "added": "2026-12-24",
-    "stars": 3851,
+    "stars": 3852,
     "forks": 456,
     "open_issues": 32,
     "created": "2026-02-07",
@@ -1419,10 +1528,11 @@
   "nexu-io/opentv": {
     "category": "app",
     "summary": "短剧与漫剧模板库和生成平台",
+    "summary_en": "Short-drama and motion-comic template library and generation platform",
     "added": "2026-12-24",
-    "stars": 2425,
+    "stars": 2428,
     "forks": 480,
-    "open_issues": 23,
+    "open_issues": 22,
     "created": "2026-12-14",
     "pushed": "2026-12-24",
     "license": "Apache-2.0",
@@ -1432,6 +1542,7 @@
   "glanderness/BeefTV": {
     "category": "app",
     "summary": "画布式 AI 视频创作工作台",
+    "summary_en": "Canvas-based AI video workspace",
     "added": "2026-12-24",
     "stars": 3070,
     "forks": 571,
@@ -1445,6 +1556,7 @@
   "HITsz-TMG/VideoClaw": {
     "category": "app",
     "summary": "对话生成影片的 AIGC Agent",
+    "summary_en": "Agent that turns a chat into a film",
     "added": "2026-12-24",
     "stars": 1950,
     "forks": 290,
@@ -1458,8 +1570,9 @@
   "Stonewuu/ai-fusion-video": {
     "category": "app",
     "summary": "融光：Agent 全流程短剧漫剧平台，Java 技术栈",
+    "summary_en": "Agent-based short-drama platform on a Java stack",
     "added": "2026-12-24",
-    "stars": 1902,
+    "stars": 1903,
     "forks": 399,
     "open_issues": 15,
     "created": "2026-03-16",
@@ -1471,6 +1584,7 @@
   "ThinkFlowLab/OpenDirector": {
     "category": "app",
     "summary": "面向 Agent 的视频创作工作流",
+    "summary_en": "Video creation workflow for agents",
     "added": "2026-12-24",
     "stars": 1181,
     "forks": 101,
@@ -1484,8 +1598,9 @@
   "GML-MMGroup/AdCraft": {
     "category": "app",
     "summary": "营销广告视频平台：无限画布、拉片复刻",
+    "summary_en": "Marketing video platform: infinite canvas and ad breakdown and remake",
     "added": "2026-12-24",
-    "stars": 1077,
+    "stars": 1078,
     "forks": 131,
     "open_issues": 16,
     "created": "2026-07-02",
@@ -1497,6 +1612,7 @@
   "MartinDelophy/ai-video-editor": {
     "category": "app",
     "summary": "人与 Agent 编辑同一时间线的本地剪辑器",
+    "summary_en": "Local editor where people and agents share one timeline",
     "added": "2026-12-24",
     "stars": 1087,
     "forks": 158,
@@ -1510,6 +1626,7 @@
   "hetpatel-11/Adobe_Premiere_Pro_MCP": {
     "category": "edit",
     "summary": "让 Agent 通过 MCP 操作 Adobe Premiere Pro",
+    "summary_en": "Lets agents operate Adobe Premiere Pro over MCP",
     "added": "2026-12-24",
     "stars": 1123,
     "forks": 193,
@@ -1523,6 +1640,7 @@
   "academa-labs/manimgx": {
     "category": "code",
     "summary": "兼容 Manim Python API 的高速数学与 3D 动画引擎",
+    "summary_en": "Fast math and 3D animation engine with Manim's Python API",
     "added": "2026-12-24",
     "stars": 3143,
     "forks": 228,
@@ -1536,6 +1654,7 @@
   "nolangz/pixel2motion": {
     "category": "code",
     "summary": "位图 logo 转 SVG 动画，附动效质检",
+    "summary_en": "Raster logo to SVG animation, with motion QA",
     "added": "2026-12-24",
     "stars": 2822,
     "forks": 230,
@@ -1549,6 +1668,7 @@
   "Remocn/remocn": {
     "category": "code",
     "summary": "Remotion 可用的动画、转场与场景组件",
+    "summary_en": "Animations, transitions and scenes for Remotion",
     "added": "2026-12-24",
     "stars": 2323,
     "forks": 148,
@@ -1562,9 +1682,10 @@
   "alexgreensh/anidoodle": {
     "category": "code",
     "summary": "用代码画插画、循环动画与发布视频",
+    "summary_en": "Illustrations, loops and launch videos drawn in code",
     "added": "2026-12-24",
     "stars": 3377,
-    "forks": 310,
+    "forks": 309,
     "open_issues": 12,
     "created": "2026-09-22",
     "pushed": "2026-12-07",
@@ -1575,6 +1696,7 @@
   "JDhruv14/line-art-animation": {
     "category": "code",
     "summary": "手绘线稿风格的 SVG 动画组件与 Skill",
+    "summary_en": "Line-art SVG animation components and skill",
     "added": "2026-12-24",
     "stars": 1765,
     "forks": 227,

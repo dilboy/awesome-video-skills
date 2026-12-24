@@ -1,5 +1,7 @@
 # Jakeschincariol/youtube-agent-skill
 
+简体中文 | [English](en/Jakeschincariol__youtube-agent-skill.md)
+
 > **内容扎实，但 star 数要打折看。** 仓库只有 1 次提交。
 
 [GitHub](https://github.com/Jakeschincariol/youtube-agent-skill) · 分类：选题与频道运营 · 研究日期：2026-12-24
