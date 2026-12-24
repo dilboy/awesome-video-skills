@@ -2,13 +2,13 @@
 
 [简体中文](README.md) | English
 
-Popular GitHub skills for making video with Claude Code, Codex and other coding agents. Scanned daily, with research reports.
+Popular GitHub skills for making video with Claude Code, Codex and other coding agents. Scanned weekly, with research reports.
 
 **{{count}}** projects, updated {{date}}.
 
 - To pick one quickly, read the [analysis and recommendations](ANALYSIS.en.md)
 - To learn about a project, open the report in the last column
-- To see what changed each day, read the [changelog](CHANGELOG.en.md)
+- To see what changed each week, read the [changelog](CHANGELOG.en.md)
 
 ## Recently added
 
@@ -33,4 +33,4 @@ python3 scripts/scan.py            # scan, refresh stars, rebuild both READMEs (
 python3 scripts/scan.py --render   # only rebuild both READMEs
 ```
 
-Keywords and thresholds are in `config.json`; the daily procedure is in [DAILY.md](DAILY.md) (Chinese). This page is generated, so edit `scripts/README.en.tpl.md` instead.
+Keywords and thresholds are in `config.json`; the weekly procedure is in [WEEKLY.md](WEEKLY.md) (Chinese). This page is generated, so edit `scripts/README.en.tpl.md` instead.

@@ -2,13 +2,13 @@
 
 简体中文 | [English](README.en.md)
 
-收录 GitHub 上 star 较多、能装进 Claude Code / Codex 等 Agent 的视频制作 Skill，每天扫描新项目，并附研究报告。
+收录 GitHub 上 star 较多、能装进 Claude Code / Codex 等 Agent 的视频制作 Skill，每周扫描新项目，并附研究报告。
 
 当前 **122** 个项目，更新于 2026-12-24。
 
 - 想直接选用：看[总体分析与选型建议](ANALYSIS.md)
 - 想了解单个项目：点表格最后一列的报告
-- 想知道每天发生了什么：看[更新日志](CHANGELOG.md)
+- 想知道每周有什么变化：看[更新日志](CHANGELOG.md)
 
 ## 最近收录
 
@@ -197,4 +197,4 @@ python3 scripts/scan.py            # 扫描、刷新 star、重新生成本页�
 python3 scripts/scan.py --render   # 只重新生成本页
 ```
 
-关键词和门槛在 `config.json`，每日流程在 [DAILY.md](DAILY.md)。本页由脚本生成，请改 `scripts/README.tpl.md` 和 `scripts/README.en.tpl.md`。
+关键词和门槛在 `config.json`，每周流程在 [WEEKLY.md](WEEKLY.md)。本页由脚本生成，请改 `scripts/README.tpl.md` 和 `scripts/README.en.tpl.md`。
