@@ -2,7 +2,7 @@
 
 [简体中文](ANALYSIS.md) | English
 
-Written 2026-12-24, based on the 122 projects listed at the time, 20 of them with in-depth reports. Judgements come from documentation, code structure and commit history, not from comparing rendered output.
+Written 2026-12-25, based on the 135 projects listed at the time, 22 of them with in-depth reports. Judgements come from documentation, code structure and commit history, not from comparing rendered output.
 
 ## Recommendations
 
@@ -20,18 +20,27 @@ Written 2026-12-24, based on the 122 projects listed at the time, 20 of them wit
 
 **If you install only three**: video-use (edit footage), video-shotcraft (make motion pieces) and rea-video (break down references). Their jobs do not overlap.
 
+## Settling on a look
+
+| Need | Look at | Note |
+|---|---|---|
+| Pick an AI video style and copy prompts | [frame-atlas](reports/en/lhlGitHub__frame-atlas.md) | Not a skill; no license |
+| Choose hand-drawn styles and layouts by number | [handraw-style](reports/en/yang0__handraw-style.md) | Mainly stills |
+| Pick a style and get the film | [lemo-opuscar](reports/en/lemomo-ai__lemo-opuscar.md), [huashu-art-motion](reports/en/alchaincyf__huashu-art-motion.md) | The former's docs bar commercial use |
+| See what code animation can look like | [cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles), [animation-styles](https://github.com/deenukhan/animation-styles) | No in-depth report yet |
+
 ## Trends
 
-1. **Drawing video with code is now mainstream.** 50 of the 122 projects do this, against 20 for AI generation and prompting. Text stays sharp, edits are easy and there are no generation fees. The trade-off is that it cannot do realistic footage.
+1. **Drawing video with code is now mainstream.** The code-rendered and art-style categories hold 63 of the 135 projects, against 20 for AI generation and prompting. Text stays sharp, edits are easy and there are no generation fees. The trade-off is that it cannot do realistic footage.
 2. **Foundations are converging on HyperFrames and Remotion.** The first uses HTML and is Apache-2.0; the second uses React, and companies may have to pay. Check which one a skill depends on.
 3. **The contest has moved from producing a video to producing a good one.** The stronger projects have output checks, pace review or shot libraries, not just a prompt.
 4. **Confirming before spending is common practice.** OpenMontage, drama-skills and video-use all ask for approval before they cut or pay.
-5. **The field is very new.** 53 projects (43%) were created since September 2026, and the picture could look quite different in six months.
+5. **The field is very new.** 64 projects (47%) were created since September 2026, and the picture could look quite different in six months.
 
 ## Four things to check first
 
-- **License.** 18 projects have custom licenses that GitHub cannot identify, 6 have none, and 4 are AGPL-3.0. hypit restricts SaaS use and lemo-opuscar's documentation bars commercial use; neither is obvious at the top of the README.
-- **Maintenance.** 30 projects have had no push in the last two months.
+- **License.** 22 projects have custom licenses that GitHub cannot identify, 7 have none, and 4 are AGPL-3.0. hypit restricts SaaS use and lemo-opuscar's documentation bars commercial use; neither is obvious at the top of the README.
+- **Maintenance.** 32 projects have had no push in the last two months.
 - **Real cost.** A free skill does not mean free video. Transcription, images, video and voice are often billed separately.
 - **What the stars mean.** One repository has a single commit and more than ten thousand stars. Look at commits, tests and issue handling too.
 

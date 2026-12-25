@@ -21,7 +21,7 @@ Popular GitHub skills for making video with Claude Code, Codex and other coding 
 ## What gets listed
 
 1. The repository contains a `SKILL.md` and is for making, editing or analysing video, or directly supports that work. Curated lists are exempt from the `SKILL.md` rule.
-2. It has at least 1,000 stars. Projects less than 30 days old become candidates at 300.
+2. It has at least 1,000 stars. Projects less than 30 days old and style projects become candidates at 300. Style atlases and prompt libraries may be listed without a `SKILL.md`.
 3. The scanner only finds candidates. Claude reads each repository, then decides whether to list it, picks the category and writes the report. Rejected projects are recorded in `data/ignored.json`.
 
 Stars measure attention, not quality, and may be inflated. Reports are based on each repository's documentation, structure and commit history. Unless a report says otherwise, the project was not installed or run. Read a third-party skill's scripts before installing it.

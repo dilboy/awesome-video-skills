@@ -230,10 +230,6 @@
   "flowith-ai/awesome-gpt-6.3-astra": {
     "reason": "首批初筛：按名称和简介判断，主要用途不是视频制作 Skill，或属于通用平台/素材工具"
   },
-  "lumtekvn/lumreels": {
-    "reason": "新项目，star 未到 1000，先观察",
-    "recheck_at": 1000
-  },
   "sakuraoxo-clio/weiyu-vibevideo-skills": {
     "reason": "新项目，star 未到 1000，先观察",
     "recheck_at": 1000
@@ -271,5 +267,27 @@
   },
   "anonfaded/FadCam": {
     "reason": "安卓录像应用，不是视频制作 Skill"
+  },
+  "ChenYilong/CYLTabBarController": {
+    "reason": "App 底部导航组件，与视频制作无关"
+  },
+  "mcncarl/yichen-skills": {
+    "reason": "内容采集与转写工具集，不是视频制作"
+  },
+  "whiteguo233/OpenBiliClaw": {
+    "reason": "内容推荐 Agent"
+  },
+  "axoviq-ai/synthadoc": {
+    "reason": "知识库引擎"
+  },
+  "ythx-101/live-panel-skill": {
+    "reason": "架构图动效面板，不以视频制作为目的"
+  },
+  "WU-HAOTIAN34/2dimg2motion": {
+    "reason": "游戏精灵动画帧生成，不是视频"
+  },
+  "op7418/Video-Wrapper-Skills": {
+    "reason": "访谈视频特效，仓库无许可证且 star 不足 1000，先观察",
+    "recheck_at": 1000
   }
 }

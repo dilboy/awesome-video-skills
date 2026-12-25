@@ -26,5 +26,15 @@
     "动画 skill in:name,description",
     "remotion in:name,description",
     "shorts skill in:name,description"
+  ],
+  "style_min_stars": 300,
+  "style_queries": [
+    "video style skill in:name,description",
+    "video styles claude in:name,description",
+    "motion style skill in:name,description",
+    "animation styles in:name,description",
+    "film style skill in:name,description",
+    "视频 风格 skill in:name,description,readme",
+    "动画 风格 skill in:name,description,readme"
   ]
 }

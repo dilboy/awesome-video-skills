@@ -19,6 +19,7 @@
 2. 读 `data/candidates.json`，逐个判断候选：
    - 用无 blob 浅克隆取内容：`git clone -q --filter=blob:none --no-checkout <url> <新的临时目录>`，再用 `git show HEAD:README.md` 等查看。
    - 不克隆到本仓库里，**不运行对方的任何代码**。
+   - 风格类（画风库、风格图鉴、按风格出片的 Skill）归入 `style`，满 300 star 即可收录；没有 `SKILL.md` 的风格资料库扫描脚本不会列出，只在用户点名时手动收录。
    - 合格的写入 `data/skills.json`，字段为 `category`（见 `data/categories.json`）、`summary`（中文，40 字以内）、`summary_en`（英文，约 15 个词以内）、`added`（当天日期）。
    - 不合格的写入 `data/ignored.json` 并给出 `reason`；star 不够但值得关注的加 `recheck_at`，涨到该值会重新出现。
 3. 写报告，中文放 `reports/`，英文放 `reports/en/`，标题下加语言切换链接（照已有报告）：

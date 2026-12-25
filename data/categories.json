@@ -3,6 +3,10 @@
     "zh": "代码生成视频与动效",
     "en": "Code-rendered video and motion graphics"
   },
+  "style": {
+    "zh": "画风与风格库",
+    "en": "Art styles and style libraries"
+  },
   "edit": {
     "zh": "剪辑与后期",
     "en": "Editing and post-production"

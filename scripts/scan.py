@@ -98,6 +98,7 @@ def search(cfg):
     jobs = [f"{q} stars:>={cfg['min_stars']}" for q in cfg["queries"]]
     # 新项目单独搜一遍，避免被老项目挤出前 100
     jobs += [f"{q} stars:>={cfg['rising_min_stars']} created:>={since}" for q in cfg["queries"][:6]]
+    jobs += [f"{q} stars:>={cfg['style_min_stars']}" for q in cfg["style_queries"]]
     found = {}
     with cf.ThreadPoolExecutor(3) as ex:
         for res in ex.map(lambda q: gh("search/repositories", q=q, sort="stars", per_page=100), jobs):
