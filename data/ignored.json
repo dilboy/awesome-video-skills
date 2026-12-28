@@ -289,5 +289,32 @@
   "op7418/Video-Wrapper-Skills": {
     "reason": "访谈视频特效，仓库无许可证且 star 不足 1000，先观察",
     "recheck_at": 1000
+  },
+  "Inginnng/EditHere": {
+    "reason": "通用的图片与视频批注工具，用于给编程助手提修改意见，不做视频制作"
+  },
+  "liyue-aigc/seedance-2-5-video-director": {
+    "reason": "与视频制作相关，但未满 1000 star，也不属于 30 天内新项目或风格类",
+    "recheck_at": 1000
+  },
+  "Lanqiao-Luca/ai-video-marker": {
+    "reason": "与视频制作相关，但未满 1000 star，也不属于 30 天内新项目或风格类",
+    "recheck_at": 1000
+  },
+  "s1dashu/director": {
+    "reason": "与视频制作相关，但未满 1000 star，也不属于 30 天内新项目或风格类",
+    "recheck_at": 1000
+  },
+  "Gitruck/cli": {
+    "reason": "与视频制作相关，但未满 1000 star，也不属于 30 天内新项目或风格类",
+    "recheck_at": 1000
+  },
+  "liangdabiao/make-prompt-seedance2": {
+    "reason": "与视频制作相关，但未满 1000 star，也不属于 30 天内新项目或风格类",
+    "recheck_at": 1000
+  },
+  "louisedesadeleer/clipify": {
+    "reason": "与视频制作相关，但未满 1000 star，也不属于 30 天内新项目或风格类",
+    "recheck_at": 1000
   }
 }
